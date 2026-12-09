@@ -1,0 +1,17 @@
+{
+  "dataset": "op3",
+  "seed": 42,
+  "genes": 2000,
+  "updates": {
+    "mean": 2000,
+    "shape": 6000,
+    "router": 400,
+    "scorer": 4000
+  },
+  "test": {
+    "populations": 144,
+    "target_cells": 36932,
+    "control_cells": 7114,
+    "control_label": "Dimethyl Sulfoxide"
+  }
+}

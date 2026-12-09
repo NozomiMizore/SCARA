@@ -1,0 +1,14 @@
+{
+  "versions": {
+    "cell_eval": "0.8.1",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "anndata": "0.12.19",
+    "scikit_learn": "1.9.0",
+    "scipy": "1.15.3",
+    "pdex": "0.2.5",
+    "polars": "1.42.1",
+    "numba_mwu": "0.1.1",
+    "h5py": "3.11.0"
+  }
+}

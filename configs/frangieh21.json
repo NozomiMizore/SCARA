@@ -1,0 +1,17 @@
+{
+  "dataset": "frangieh21",
+  "seed": 42,
+  "genes": 4000,
+  "updates": {
+    "mean": 2000,
+    "shape": 8000,
+    "router": 400,
+    "scorer": 2000
+  },
+  "test": {
+    "populations": 87,
+    "target_cells": 19156,
+    "control_cells": 4584,
+    "control_label": "control"
+  }
+}

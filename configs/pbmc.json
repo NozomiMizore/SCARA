@@ -1,0 +1,17 @@
+{
+  "dataset": "pbmc",
+  "seed": 42,
+  "genes": 2000,
+  "updates": {
+    "mean": 2000,
+    "shape": 4000,
+    "router": 2000,
+    "scorer": 4000
+  },
+  "test": {
+    "populations": 4452,
+    "target_cells": 2260453,
+    "control_cells": 235478,
+    "control_label": "PBS"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "dataset": "sciplex3",
+  "seed": 42,
+  "genes": 4000,
+  "updates": {
+    "mean": 4000,
+    "shape": 2000,
+    "router": 400,
+    "scorer": 400
+  },
+  "test": {
+    "populations": 86,
+    "target_cells": 27963,
+    "control_cells": 2984,
+    "control_label": "control"
+  }
+}
